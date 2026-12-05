@@ -538,6 +538,19 @@
         text-align: center; padding: 16px; color: var(--muted);
         font-family: var(--serif); font-size: 18px;
       }
+
+      /* PHOTO PRODUCTS — private gallery storefront */
+      .product-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:36px; }
+      .product-card { background:var(--bg-2); border:1px solid var(--border); padding:24px; display:flex; flex-direction:column; gap:12px; }
+      .product-card svg { width:100%; height:116px; color:var(--accent); }
+      .product-card h3 { font-family:var(--serif); font-size:28px; font-weight:400; line-height:1.15; }
+      .product-card p { color:var(--muted); font-size:14px; }
+      .product-card p[lang="es"] { font-size:13px; }
+      .product-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+      .product-note { color:var(--muted); font-size:14px; margin-top:18px; max-width:780px; }
+      .product-card svg * { vector-effect:non-scaling-stroke; }
+      @media(max-width:960px) { .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+      @media(max-width:480px) { .product-grid { grid-template-columns:1fr; } .product-card { padding:20px; } .product-card svg { height:90px; } }
     </style>
   </head>
   <body>
@@ -550,6 +563,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#sessions">Sessions &amp; Prices</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#photo-products">Photo Products</a></li>
         <li><a href="galleries/">Client Galleries</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="#es" lang="es">Español</a></li>
@@ -748,6 +762,54 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- PHOTO PRODUCTS -->
+      <section id="photo-products" class="section" aria-labelledby="photo-products-heading">
+        <div class="section-narrow">
+          <header class="section-head reveal">
+            <p class="section-eyebrow">Beyond the digital · Más allá de lo digital</p>
+            <h2 class="section-title" id="photo-products-heading">Memories made <em>to last</em>.</h2>
+            <p class="section-lead">Your photographs deserve a place beyond the screen. Explore professional photo products through your private client gallery, fulfilled by our print partner, Saal Digital.</p>
+            <p class="product-note" lang="es">Tus recuerdos merecen algo más que una pantalla. Descubre productos fotográficos profesionales desde tu galería privada, elaborados por nuestro proveedor de impresión, Saal Digital.</p>
+          </header>
+          <div class="product-grid">
+            <article class="product-card">
+              <svg viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 26c-15-8-35-8-48-3v49c16-5 33-4 48 4 15-8 32-9 48-4V23c-13-5-33-5-48 3Z"/><path d="M60 26v50M22 33h27v23H22zM71 33h26v23H71zM22 63h27M71 63h26"/></svg>
+              <h3>Photo Albums</h3>
+              <p lang="es">Álbumes fotográficos</p>
+              <p>Bring the story of your session together in a beautifully printed photo book.</p>
+              <p lang="es">Reúne los recuerdos de tu sesión en un álbum impreso.</p>
+            </article>
+            <article class="product-card">
+              <svg viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="27" y="13" width="66" height="71" rx="1"/><rect x="34" y="20" width="52" height="57"/><circle cx="70" cy="34" r="6"/><path d="m35 65 18-22 12 14 8-9 12 17"/></svg>
+              <h3>Wall Art</h3>
+              <p lang="es">Cuadros y decoración</p>
+              <p>Turn a favorite photograph into a statement piece for your home.</p>
+              <p lang="es">Convierte tu fotografía favorita en una pieza especial para tu hogar.</p>
+            </article>
+            <article class="product-card">
+              <svg viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m24 26 65-8 8 55-65 8Z"/><rect x="18" y="17" width="68" height="56" fill="var(--bg-2)"/><rect x="24" y="23" width="56" height="36"/><circle cx="65" cy="33" r="5"/><path d="m24 58 18-19 13 13 8-8 16 14"/></svg>
+              <h3>Professional Prints</h3>
+              <p lang="es">Impresiones profesionales</p>
+              <p>Enjoy your favorite images in physical prints made for sharing and displaying.</p>
+              <p lang="es">Disfruta tus imágenes en impresiones para compartir o exhibir.</p>
+            </article>
+            <article class="product-card">
+              <svg viewBox="0 0 120 96" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="25" y="42" width="70" height="12"/><path d="M31 54v30h58V54M60 42v42M60 42C29 42 37 14 49 25l11 17ZM60 42c31 0 23-28 11-17L60 42Z"/></svg>
+              <h3>Personalized Gifts</h3>
+              <p lang="es">Regalos personalizados</p>
+              <p>Explore photo gifts and keepsakes for family, friends and special occasions.</p>
+              <p lang="es">Descubre regalos con fotografías para familiares y ocasiones especiales.</p>
+            </article>
+          </div>
+          <div class="product-actions">
+            <a class="hero-cta hero-cta-primary" href="galleries/">Open your gallery / Abrir mi galería</a>
+            <a class="hero-cta" href="#contact">Request a session / Solicitar sesión</a>
+          </div>
+          <p class="product-note">Already a client? Use your private access code to view your photographs. Product availability, final prices and shipping options are shown in the gallery shop when ordering is enabled. Orders are completed through Saal Photo Portal.</p>
+          <p class="product-note" lang="es">¿Ya eres cliente? Usa tu código privado para acceder a tus fotografías. La disponibilidad, los precios finales y las opciones de envío se muestran en la tienda de la galería cuando estén habilitados los pedidos. Las compras se completan a través de Saal Photo Portal.</p>
         </div>
       </section>
 
