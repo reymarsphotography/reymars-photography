@@ -2,9 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Reymars Photography | Capturing Moments in Miami</title>
+    <title>Reymar’s Photography | Miami Mobile Family &amp; Portrait Photographer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Reymars Photography in Miami — portraits, couples, maternity and events. Unique, emotional images that tell stories. Book your session today." />
+    <meta name="description" content="Miami mobile photographer for families, portraits, couples, maternity, graduations and intimate celebrations. At-home and outdoor sessions. See starting prices and request your date. English and Spanish." />
     <meta name="theme-color" content="#0A0A0A" />
     <meta name="format-detection" content="telephone=no" />
 
@@ -15,14 +15,14 @@
     <meta property="og:site_name" content="Reymars Photography" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://reymarsphotography.art/" />
-    <meta property="og:title" content="Reymars Photography | Capturing Moments in Miami" />
-    <meta property="og:description" content="Portraits, couples, maternity and events photography in Miami. Book your session." />
+    <meta property="og:title" content="Reymar’s Photography | Miami Mobile Family &amp; Portrait Photographer" />
+    <meta property="og:description" content="Family, portrait, couples and maternity photography at your home or outdoors in Miami. Explore sessions and request your date." />
     <meta property="og:image" content="https://reymarsphotography.art/images/pic08.jpg" />
     <meta property="og:image:alt" content="Reymars Photography — portrait session in Miami" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Reymars Photography | Capturing Moments in Miami" />
-    <meta name="twitter:description" content="Portraits, couples, maternity and events photography in Miami. Book your session." />
+    <meta name="twitter:title" content="Reymar’s Photography | Miami Mobile Family &amp; Portrait Photographer" />
+    <meta name="twitter:description" content="Family, portrait, couples and maternity photography at your home or outdoors in Miami. Explore sessions and request your date." />
     <meta name="twitter:image" content="https://reymarsphotography.art/images/pic08.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@
       "@id": "https://reymarsphotography.art/#business",
       "name": "Reymars Photography",
       "alternateName": "Reymar's Photography",
-      "description": "Professional portrait, couples, maternity and event photographer based in Miami, Florida.",
+      "description": "Mobile family, portrait, couples, maternity and small celebration photography at homes and outdoor locations in Miami, Florida.",
       "url": "https://reymarsphotography.art/",
       "image": "https://reymarsphotography.art/images/pic08.jpg",
       "logo": "https://reymarsphotography.art/images/icons/icon-512.png",
@@ -84,7 +84,9 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Portrait photography" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Couples photography" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maternity photography" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Event photography" } }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family photography" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Graduation photography" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Small family celebration photography" } }
       ]
     }
     </script>
@@ -191,6 +193,33 @@
         transition: background .3s, color .3s, border-color .3s;
       }
       .hero-cta:hover { background: var(--text); color: var(--bg); }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      .hero-cta-primary { background: var(--text); color: var(--bg); }
+      .hero-cta-primary:hover { background: var(--accent); border-color: var(--accent); }
+      .mobile-promise { color: var(--text); margin: -26px auto 30px; max-width: 38rem; }
+      .section[id] { scroll-margin-top: 100px; }
+      .seasonal-offer { padding: 36px; border: 1px solid var(--accent); background: var(--bg-2); margin-bottom: 24px; }
+      .seasonal-offer h3 { font: 400 clamp(1.8rem, 4vw, 2.5rem) var(--serif); margin-bottom: 12px; }
+      .seasonal-offer p { margin: 10px 0; }
+      .seasonal-offer .price { font-size: 22px; color: var(--accent); }
+      .session-note { color: var(--muted); margin: 24px 0; font-size: 14px; }
+      .booking-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 36px; }
+      .booking-steps div { border-top: 1px solid var(--border); padding-top: 16px; }
+      .booking-steps strong { display: block; color: var(--accent); font-weight: 500; }
+      .booking-steps p { color: var(--muted); margin-top: 6px; }
+      .spanish-summary { max-width: 800px; margin: 0 auto; }
+      .spanish-summary p { margin: 14px 0; }
+      .spanish-summary ul { padding-left: 22px; margin: 16px 0; }
+      .spanish-summary .hero-cta { margin-top: 14px; }
+      @media (max-width: 480px) {
+        .nav, .nav.scrolled { flex-wrap: wrap; gap: 8px; padding: 10px 14px; }
+        .nav-links { flex-wrap: wrap; gap: 6px 12px; }
+        .nav-links a { font-size: 10px; letter-spacing: .03em; }
+        .hero-actions .hero-cta { padding: 12px 18px; }
+        .seasonal-offer { padding: 22px; }
+        .booking-steps { grid-template-columns: 1fr; gap: 12px; }
+        .contact-info dd { overflow-wrap: anywhere; }
+      }
       .hero-scroll {
         position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
         font-size: 10px; letter-spacing: .3em; text-transform: uppercase;
@@ -515,9 +544,10 @@
       <ul class="nav-links">
         <li><a href="#portfolio">Work</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#sessions">Sessions</a></li>
+        <li><a href="#sessions">Sessions &amp; Prices</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="#es" lang="es">Español</a></li>
       </ul>
     </nav>
 
@@ -526,13 +556,14 @@
       <section id="top" class="hero">
         <div class="hero-bg" role="img" aria-label="Portrait session in Miami"></div>
         <div class="hero-inner">
-          <p class="hero-eyebrow">Miami · Est. 2018</p>
+          <p class="hero-eyebrow">Miami · Mobile Photography · Est. 2018</p>
           <h1 class="hero-title">
             Capturing <em>moments</em>
             <strong>that tell stories.</strong>
           </h1>
-          <p class="hero-sub">Portrait <span>·</span> Couples <span>·</span> Maternity <span>·</span> Events</p>
-          <a href="#portfolio" class="hero-cta">View Portfolio</a>
+          <p class="hero-sub">Families <span>·</span> Portraits <span>·</span> Couples <span>·</span> Maternity</p>
+          <p class="mobile-promise">Professional photography at your home or a beautiful outdoor location. We come to you.</p>
+          <div class="hero-actions"><a href="#sessions" class="hero-cta hero-cta-primary">Explore sessions &amp; prices</a><a href="#portfolio" class="hero-cta">View portfolio</a></div>
         </div>
         <div class="hero-scroll">Scroll ↓</div>
       </section>
@@ -559,6 +590,91 @@
           <img src="images/Mari_and_Agustina.webp" alt="" loading="lazy" />
         </div>
       </div>
+
+      <!-- SESSIONS -->
+      <section id="sessions" class="section">
+        <div class="section-narrow">
+          <header class="section-head reveal">
+            <p class="section-eyebrow">Sessions</p>
+            <h2 class="section-title">Choose your <em>experience</em>.</h2>
+            <p class="section-lead">At your home or outdoors in Miami. All starting prices are in USD; your final quote depends on location, session details and availability.</p>
+          </header>
+
+          <aside class="seasonal-offer" id="christmas">
+            <p class="section-eyebrow">December 2026 · Christmas at Home</p>
+            <h3>Your tree. Your family. Your memories.</h3>
+            <p>Enjoy a family Christmas portrait session in the comfort of your home, using your own holiday decorations.</p>
+            <p>Ask about a 30-minute session with 8 edited digital photographs, for up to 5 people. Dates and delivery before Christmas are subject to confirmation.</p>
+            <a class="hero-cta hero-cta-primary" href="#contact">Ask about Christmas sessions</a>
+          </aside>
+
+          <div class="sessions-grid">
+            <article class="session-card reveal">
+              <h3>Portrait</h3>
+              <p class="price">From $150</p>
+              <ul>
+                <li><span>Duration</span><strong>1 hour</strong></li>
+                <li><span>Location</span><strong>Home / outdoors</strong></li>
+                <li><span>Edited photos</span><strong>15</strong></li>
+                <li><span>Delivery</span><strong>7 days</strong></li>
+              </ul>
+              <a href="#contact" class="btn">Request availability</a>
+            </article>
+
+            <article class="session-card reveal">
+              <h3>Couples</h3>
+              <p class="price">From $225</p>
+              <ul>
+                <li><span>Duration</span><strong>1.5 hours</strong></li>
+                <li><span>Location</span><strong>Home / outdoors</strong></li>
+                <li><span>Edited photos</span><strong>25</strong></li>
+                <li><span>Delivery</span><strong>7 days</strong></li>
+              </ul>
+              <a href="#contact" class="btn">Request availability</a>
+            </article>
+
+            <article class="session-card reveal">
+              <h3>Maternity &amp; Events</h3>
+              <p class="price">Maternity from $275<br>Small events from $350</p>
+              <ul>
+                <li><span>Duration</span><strong>2–4 hours</strong></li>
+                <li><span>Location</span><strong>Agreed location</strong></li>
+                <li><span>Edited photos</span><strong>40+</strong></li>
+                <li><span>Delivery</span><strong>10 days</strong></li>
+              </ul>
+              <a href="#contact" class="btn">Request availability</a>
+            </article>
+
+            <article class="session-card reveal">
+              <h3>Family</h3>
+              <p class="price">Request a quote</p>
+              <ul>
+                <li><span>Occasion</span><strong>Family memories</strong></li>
+                <li><span>Location</span><strong>Home / outdoors</strong></li>
+                <li><span>Deliverables</span><strong>Edited digital photos</strong></li>
+              </ul>
+              <a href="#contact" class="btn">Request availability</a>
+            </article>
+
+            <article class="session-card reveal">
+              <h3>Graduation</h3>
+              <p class="price">Request a quote</p>
+              <ul>
+                <li><span>Occasion</span><strong>Graduation portraits</strong></li>
+                <li><span>Location</span><strong>Agreed location</strong></li>
+                <li><span>Deliverables</span><strong>Edited digital photos</strong></li>
+              </ul>
+              <a href="#contact" class="btn">Request availability</a>
+            </article>
+          </div>
+          <p class="session-note">No studio visit needed. Travel beyond the agreed service area and any location fees will be discussed before you book. Your date is reserved after we agree on the details and receive the 50% deposit.</p>
+          <div class="booking-steps" aria-label="How to book">
+            <div><strong>01 · Request</strong><p>Tell us your session type, date and preferred area.</p></div>
+            <div><strong>02 · Confirm</strong><p>Receive a quote, availability and session details.</p></div>
+            <div><strong>03 · Reserve</strong><p>Confirm your date with a 50% deposit.</p></div>
+          </div>
+        </div>
+      </section>
 
       <!-- PORTFOLIO -->
       <section id="portfolio" class="section">
@@ -610,70 +726,22 @@
         <div class="section-narrow">
           <div class="about-grid">
             <div class="about-image reveal">
-              <img src="images/pic08.jpg" alt="Reymars Photography studio portrait" loading="lazy">
+              <img src="images/pic08.jpg" alt="Reymars Photography portrait" loading="lazy">
             </div>
             <div class="about-text reveal">
               <p class="section-eyebrow">About</p>
               <h2 class="section-title" style="margin-bottom:32px">The eye behind <em>the lens</em>.</h2>
-              <p>I am a photographer based in Miami. From a very young age, I have been passionate about art in general, with a special focus on visual arts.</p>
+              <p>I am a mobile photographer based in Miami, passionate about visual arts. I bring the photography experience to your home or an agreed outdoor location, so you can feel comfortable and be yourself.</p>
               <p>I like to study my clients in order to elevate my photography to the highest level. Each session is unique and exclusive, tailored to each person's preferences.</p>
               <p>I am grateful to everyone who has trusted my work and allowed me to be part of their personal story.</p>
               <div class="about-specialties">
                 <span>Portrait</span>
                 <span>Couples</span>
                 <span>Maternity</span>
-                <span>Events</span>
+                <span>Families</span>
+                <span>Small celebrations</span>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SESSIONS -->
-      <section id="sessions" class="section">
-        <div class="section-narrow">
-          <header class="section-head reveal">
-            <p class="section-eyebrow">Sessions</p>
-            <h2 class="section-title">Choose your <em>experience</em>.</h2>
-            <p class="section-lead">Every session is tailored to you. Starting prices are in USD; your final quote depends on location and session details. Tell me what you have in mind and I'll build something just for you.</p>
-          </header>
-
-          <div class="sessions-grid">
-            <article class="session-card reveal">
-              <h3>Portrait</h3>
-              <p class="price">From $150</p>
-              <ul>
-                <li><span>Duration</span><strong>1 hour</strong></li>
-                <li><span>Location</span><strong>Miami</strong></li>
-                <li><span>Edited photos</span><strong>15</strong></li>
-                <li><span>Delivery</span><strong>7 days</strong></li>
-              </ul>
-              <a href="#contact" class="btn">Request pricing</a>
-            </article>
-
-            <article class="session-card reveal">
-              <h3>Couples</h3>
-              <p class="price">From $225</p>
-              <ul>
-                <li><span>Duration</span><strong>1.5 hours</strong></li>
-                <li><span>Location</span><strong>Miami</strong></li>
-                <li><span>Edited photos</span><strong>25</strong></li>
-                <li><span>Delivery</span><strong>7 days</strong></li>
-              </ul>
-              <a href="#contact" class="btn">Request pricing</a>
-            </article>
-
-            <article class="session-card reveal">
-              <h3>Maternity &amp; Events</h3>
-              <p class="price">Maternity from $275<br>Small events from $350</p>
-              <ul>
-                <li><span>Duration</span><strong>2–4 hours</strong></li>
-                <li><span>Location</span><strong>Your choice</strong></li>
-                <li><span>Edited photos</span><strong>40+</strong></li>
-                <li><span>Delivery</span><strong>10 days</strong></li>
-              </ul>
-              <a href="#contact" class="btn">Request pricing</a>
-            </article>
           </div>
         </div>
       </section>
@@ -689,7 +757,7 @@
             <div class="faq-item">
               <details>
                 <summary>Where do sessions take place?</summary>
-                <p>Most sessions happen in Miami, Miami Beach, Doral and Hialeah. I can also travel to other locations within South Florida for an additional fee — just let me know where you have in mind.</p>
+                <p>We come to your home or an agreed outdoor location in Miami, Miami Beach, Doral and Hialeah, including nearby areas such as Kendall. We do not operate a client-facing studio. Travel outside the agreed area and location fees are discussed in advance.</p>
               </details>
             </div>
             <div class="faq-item">
@@ -714,6 +782,24 @@
         </div>
       </section>
 
+      <!-- SPANISH BOOKING GUIDE -->
+      <section id="es" class="section" lang="es">
+        <div class="section-narrow spanish-summary">
+          <p class="section-eyebrow">Fotografía en Miami · Español</p>
+          <h2 class="section-title">Tus recuerdos, <em>a tu manera</em>.</h2>
+          <p>Somos un servicio de fotografía móvil: vamos a tu hogar o a una locación exterior acordada. No necesitas desplazarte a un estudio.</p>
+          <ul>
+            <li>Retratos individuales desde $150.</li>
+            <li>Parejas desde $225.</li>
+            <li>Maternidad desde $275.</li>
+            <li>Celebraciones pequeñas desde $350.</li>
+            <li>Familias, graduaciones y Navidad a domicilio: solicita una cotización.</li>
+          </ul>
+          <p>Cuéntanos qué celebración tienes en mente, la fecha y la zona de Miami. Te confirmaremos disponibilidad, precio y condiciones. Una vez acordados los detalles, un depósito del 50% reserva tu fecha.</p>
+          <a href="#contact" class="hero-cta hero-cta-primary">Solicitar disponibilidad</a>
+        </div>
+      </section>
+
       <!-- CONTACT -->
       <section id="contact" class="section contact">
         <div class="section-narrow">
@@ -721,7 +807,7 @@
             <div class="contact-info reveal">
               <p class="section-eyebrow">Contact</p>
               <h3>Let's create something <em style="font-family:var(--serif);color:var(--accent)">together</em>.</h3>
-              <p>Tell me about your session — the occasion, the mood, the people. I'll get back to you within 24 hours with availability and pricing.</p>
+              <p>Tell us the session type, preferred date, general location and number of people. We will confirm availability and your quote. English and Spanish inquiries are welcome.</p>
               <dl>
                 <div>
                   <dt>Email</dt>
@@ -742,18 +828,18 @@
               <input type="hidden" name="_subject" value="New message from reymarsphotography.art" />
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
               <div>
-                <label for="name">Your name</label>
+                <label for="name">Your name / Nombre</label>
                 <input id="name" type="text" name="name" required autocomplete="name" />
               </div>
               <div>
-                <label for="email">Your email</label>
+                <label for="email">Your email / Correo electrónico</label>
                 <input id="email" type="email" name="email" required autocomplete="email" />
               </div>
               <div>
-                <label for="message">Tell me about your session</label>
-                <textarea id="message" name="message" required minlength="10"></textarea>
+                <label for="message">Tell us about your session / Cuéntanos sobre tu sesión</label>
+                <textarea id="message" name="message" required minlength="10" placeholder="Session type, preferred date, area, number of people / Tipo de sesión, fecha, zona, participantes"></textarea>
               </div>
-              <button type="submit">Send Message</button>
+              <button type="submit">Request availability / Consultar</button>
             </form>
           </div>
         </div>
