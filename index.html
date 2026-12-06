@@ -686,11 +686,11 @@
               <a href="#contact" class="btn">Request availability</a>
             </article>
           </div>
-          <p class="session-note">No studio visit needed. Travel beyond the agreed service area and any location fees will be discussed before you book. Request a quote at no cost. Once we agree on the details, we confirm your appointment. Payment is arranged directly with the photographer.</p>
+          <p class="session-note">No studio visit needed. Travel beyond the agreed service area and any location fees will be discussed before you book. Request a quote at no cost. Once we agree on the details, we send your photography agreement for electronic signature. Your appointment is confirmed after we receive it and recheck availability.</p>
           <div class="booking-steps" aria-label="How to book">
             <div><strong>01 · Request</strong><p>Tell us your session type, date and preferred area.</p></div>
             <div><strong>02 · Confirm</strong><p>Receive a quote, availability and session details.</p></div>
-            <div><strong>03 · Reserve</strong><p>Once confirmed, your appointment is added to our calendar. No advance payment is required.</p></div>
+            <div><strong>03 · Reserve</strong><p>Sign your photography agreement electronically. We confirm your appointment after checking availability.</p></div>
           </div>
         </div>
       </section>
@@ -944,7 +944,7 @@
                 <label for="message">Tell us about your session / Cuéntanos sobre tu sesión</label>
                 <textarea id="message" name="message" required minlength="10" placeholder="Number of people, location preference and special requests / Participantes, locación preferida y detalles"></textarea>
               </div>
-              <p class="inquiry-note">Free appointment request, not a confirmed booking. No advance payment is required. We will confirm availability and details directly with you. / Solicitud de cita gratuita, no confirma una reserva. No se exige pago por adelantado. Confirmaremos disponibilidad y detalles directamente contigo.</p>
+              <p class="inquiry-note">Appointment request only. We will check availability and send your photography agreement for electronic signature before confirming your appointment. / Esta es una solicitud de cita. Verificaremos disponibilidad y enviaremos el formulario fotográfico para firma electrónica antes de confirmar tu cita.</p>
               <button type="submit">Request availability / Consultar</button>
             </form>
           </div>
@@ -975,6 +975,34 @@
     </dialog>
 
     <script>
+
+      // Date and time are Miami wall time, regardless of the visitor's device zone.
+      (() => {
+        const form = document.querySelector('form.contact-form');
+        const date = document.getElementById('preferred_date');
+        const time = document.getElementById('preferred_time');
+        const clock = new Intl.DateTimeFormat('en-CA', {timeZone:'America/New_York', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'});
+        function validate() {
+          const p = Object.fromEntries(clock.formatToParts(new Date()).map(x=>[x.type,x.value]));
+          const today = p.year+'-'+p.month+'-'+p.day;
+          const now = p.hour+':'+p.minute;
+          date.min = today;
+          date.setCustomValidity('');
+          time.setCustomValidity('');
+          if (date.value && date.value < today) date.setCustomValidity('Choose today or a future date. / Elige hoy o una fecha futura.');
+          if (time.value && !date.value) date.setCustomValidity('Choose a date for this time. / Selecciona una fecha para esta hora.');
+          if (date.value === today && time.value && time.value <= now) time.setCustomValidity('Choose a future time in Miami. / Elige una hora futura de Miami.');
+        }
+        for (const input of [date,time]) {
+          input.addEventListener('input',validate);
+          input.addEventListener('change',validate);
+        }
+        form.addEventListener('submit',e=>{validate();if(!form.reportValidity())e.preventDefault();});
+        window.addEventListener('pageshow',validate);
+        form.addEventListener('focusin',validate);
+        validate();
+      })();
+
       // Nav scroll effect
       const nav = document.getElementById('nav');
       window.addEventListener('scroll', () => {
