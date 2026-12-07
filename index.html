@@ -585,6 +585,7 @@
       .mobile-promise {color:var(--muted);margin:0 0 26px;max-width:31rem;font-size:clamp(1rem,1.5vw,1.125rem)}
       .hero-actions {justify-content:flex-start;gap:10px;align-items:center}
       .hero-cta,.session-card .btn,.contact-form button,.fab-book,.nav-book {min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;font-weight:500;letter-spacing:.10em;font-size:12px;line-height:1.4;text-align:center;border:1px solid var(--button);border-radius:2px}
+      .nav-book {display:none}
       .hero-cta-primary,.contact-form button,.fab-book,.nav-book,.fab-sms {background:var(--button);color:var(--button-text)}
       .hero-cta-primary:hover,.contact-form button:hover,.fab-book:hover,.nav-book:hover,.fab-sms:hover {background:#46534A;color:#fff;border-color:#46534A}
       .hero-cta:not(.hero-cta-primary):hover,.session-card .btn:hover {background:var(--button);color:#fff}
@@ -677,7 +678,7 @@
         .portfolio-grid {gap:8px}
         .about-image {box-shadow:7px 7px 0 #E5DCCD}
         .fab {bottom:max(12px,env(safe-area-inset-bottom));right:12px}
-        .fab-sms {display:none}
+        .fab {display:none}
         .fab-book {font-size:11px;padding:11px 16px;min-height:44px}
         .footer-social {flex-wrap:wrap;gap:16px}
       }
@@ -698,7 +699,7 @@
     <nav class="nav" id="nav" aria-label="Main navigation">
       <a href="#top" class="nav-logo" aria-label="Reymar’s Photography — home"><img src="images/icons/reymars-logo.png" alt="" width="512" height="512"><span class="brand-wordmark">Reymar’s<small>PHOTOGRAPHY</small></span></a>
       <a href="#contact" class="nav-book">Book a session</a>
-      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav-links"><span aria-hidden="true">☰</span><span>Menu</span></button>
+      <button type="button" class="nav-toggle" aria-label="Menu / Menú" aria-expanded="false" aria-controls="main-nav-links"><span aria-hidden="true">☰</span><span>Menu</span></button>
       <ul class="nav-links" id="main-nav-links">
         <li><a href="#portfolio">Work</a></li>
         <li><a href="#about">About</a></li>
