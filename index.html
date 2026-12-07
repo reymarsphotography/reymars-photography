@@ -5,7 +5,7 @@
     <title>Reymar’s Photography | Miami Mobile Family &amp; Portrait Photographer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Miami mobile photographer for families, portraits, couples, maternity, graduations and intimate celebrations. At-home and outdoor sessions. See starting prices and request your date. English and Spanish." />
-    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="theme-color" content="#FAF8F4" />
     <meta name="format-detection" content="telephone=no" />
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -551,14 +551,156 @@
       .product-card svg * { vector-effect:non-scaling-stroke; }
       @media(max-width:960px) { .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
       @media(max-width:480px) { .product-grid { grid-template-columns:1fr; } .product-card { padding:20px; } .product-card svg { height:90px; } }
+    
+      /* EDITORIAL LIGHT — isolated presentation layer */
+      :root {
+        color-scheme: light;
+        --bg: #FAF8F4; --bg-2: #F0EBE3; --bg-3: #EAE4DA;
+        --text: #222420; --muted: #52534F; --dim: #62645F;
+        --accent: #82673F; --border: #D9D0C3;
+        --paper: #FFFFFF; --button: #26332F; --button-text: #FFFFFF;
+      }
+      body {font-weight:400;line-height:1.65}
+      a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+      .nav,.nav.scrolled {position:sticky;top:0;background:rgba(250,248,244,.98);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px clamp(18px,3vw,44px);gap:20px;flex-wrap:nowrap;min-height:84px}
+      .nav-logo {display:flex;align-items:center;gap:11px;flex-shrink:0;color:var(--text);text-decoration:none;line-height:1}
+      .nav-logo img,.footer-brand img {width:55px;height:55px;object-fit:contain;mix-blend-mode:multiply}
+      .nav-logo .brand-wordmark {font-family:var(--serif);font-size:25px;font-weight:600;letter-spacing:-.025em;color:var(--text)}
+      .brand-wordmark small {display:block;font:500 9px/1.7 var(--sans);letter-spacing:.22em;margin-top:3px;color:var(--muted)}
+      .nav-links {margin-left:auto;gap:clamp(10px,1.25vw,25px);align-items:center}
+      .nav-links a {font-size:11px;letter-spacing:.035em;font-weight:500;color:var(--text);white-space:nowrap}
+      .nav-links a:hover {color:var(--accent)}
+      .nav-book,.nav-toggle {display:none}
+      .hero {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"copy photo";gap:clamp(24px,5vw,76px);max-width:1500px;margin:auto;min-height:0;padding:clamp(32px,5vw,72px) clamp(20px,5vw,80px);text-align:left;align-items:center;overflow:visible}
+      .hero-bg {grid-area:photo;position:relative;inset:auto;z-index:auto;filter:none;background:none;aspect-ratio:4/5;overflow:hidden;max-height:720px}
+      .hero-bg img {width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+      .hero::after {display:none}
+      .hero-inner {grid-area:copy;max-width:630px;padding:12px 0}
+      .hero-eyebrow,.section-eyebrow {font-weight:500;letter-spacing:.20em}
+      .hero-eyebrow {margin-bottom:20px}
+      .hero-title {font-size:clamp(3.4rem,5.4vw,6.1rem);line-height:.99;letter-spacing:-.045em;margin-bottom:22px}
+      .hero-title strong {font-weight:500}
+      .hero-sub {font-size:12px;line-height:1.8;letter-spacing:.12em;margin-bottom:20px;color:var(--muted)}
+      .hero-sub span {margin:0 4px}
+      .mobile-promise {color:var(--muted);margin:0 0 26px;max-width:31rem;font-size:clamp(1rem,1.5vw,1.125rem)}
+      .hero-actions {justify-content:flex-start;gap:10px;align-items:center}
+      .hero-cta,.session-card .btn,.contact-form button,.fab-book,.nav-book {min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;font-weight:500;letter-spacing:.10em;font-size:12px;line-height:1.4;text-align:center;border:1px solid var(--button);border-radius:2px}
+      .nav-book {display:none}
+      .hero-cta-primary,.contact-form button,.fab-book,.nav-book,.fab-sms {background:var(--button);color:var(--button-text)}
+      .hero-cta-primary:hover,.contact-form button:hover,.fab-book:hover,.nav-book:hover,.fab-sms:hover {background:#46534A;color:#fff;border-color:#46534A}
+      .hero-cta:not(.hero-cta-primary):hover,.session-card .btn:hover {background:var(--button);color:#fff}
+      .hero-prices {display:block;width:100%;font-size:13px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;margin-top:6px}
+      .film-strip {padding:18px 0;background:var(--bg-2);overflow-x:auto;scrollbar-width:thin}
+      .film-strip-track {padding:0 20px;animation:none;gap:12px}
+      .film-strip-track img {height:clamp(115px,13vw,200px);filter:none}
+      .film-strip-track img:nth-child(n+9) {display:none}
+      .section {padding:clamp(60px,7vw,104px) clamp(20px,4vw,52px)}
+      .section[id] {scroll-margin-top:110px}
+      .section-head {margin-bottom:40px}
+      .section-title {font-size:clamp(2.65rem,4.4vw,4.3rem);letter-spacing:-.025em}
+      .section-lead {font-size:16px}
+      .reveal {opacity:1;transform:none;transition:none}
+      .seasonal-offer {border:1px solid var(--border);border-left:3px solid var(--accent);background:#F1ECE3;padding:clamp(22px,4vw,44px);margin-bottom:24px}
+      .seasonal-offer .hero-cta {margin-top:12px}
+      .sessions-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+      .session-card {background:var(--paper);padding:32px 25px;box-shadow:0 4px 20px rgba(37,34,25,.035)}
+      .session-card h3 {font-size:32px;font-weight:500}
+      .session-card .price {color:var(--accent);font-weight:500;margin-bottom:23px}
+      .session-card ul {margin-bottom:24px}
+      .session-card ul li {gap:8px;line-height:1.5}
+      .session-card ul li strong {text-align:right;font-weight:500}
+      .session-card .btn {margin-top:auto}
+      .booking-steps strong {font-weight:600}
+      #portfolio {background:#fff}
+      .portfolio-grid {gap:14px}
+      .grid-item {border:0}
+      .grid-item:hover img {filter:none;transform:scale(1.035)}
+      .grid-caption {color:#fff;background:linear-gradient(to top,rgba(0,0,0,.72),transparent)}
+      .grid-item:focus-visible .grid-caption {opacity:1;transform:none}
+      .about-image {box-shadow:12px 12px 0 #E5DCCD}
+      .product-card {background:var(--paper)}
+      .contact-grid {gap:clamp(28px,5vw,70px);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+      .contact-form {background:var(--paper);border:1px solid var(--border);padding:clamp(18px,3vw,36px);gap:18px;min-width:0}
+      .contact-form label {font-size:12px;letter-spacing:.04em;font-weight:500;color:var(--text)}
+      .contact-form input:not([type=hidden]):not([name=_gotcha]),.contact-form textarea,.contact-form select {width:100%;max-width:100%;min-width:0;background:#fff;border:1px solid #BDB5A7;border-radius:3px;padding:12px;font-size:16px;line-height:1.5;min-height:48px;color:var(--text)}
+      .contact-form input[type=date],.contact-form input[type=time] {color-scheme:light}
+      .contact-form button {justify-self:stretch;margin-top:0}
+      .contact-info dd {overflow-wrap:anywhere}
+      .footer {background:var(--bg);font-size:12px;padding:30px clamp(20px,4vw,52px) 100px}
+      .footer-brand {display:flex;align-items:center;gap:10px}
+      .footer-brand img {width:44px;height:44px}
+      .fab {gap:8px;right:18px;bottom:max(18px,env(safe-area-inset-bottom))}
+      .fab-book {box-shadow:0 4px 14px #0002}
+      .lightbox-close,.lightbox-caption {color:#fff}
+      .lightbox::backdrop {background:rgba(0,0,0,.90)}
+      @media(max-width:1160px) {
+        .nav,.nav.scrolled {gap:12px;min-height:72px;padding:9px 20px;flex-wrap:wrap}
+        .nav-logo img {width:46px;height:46px}
+        .nav-logo .brand-wordmark {font-size:23px}
+        .nav-book {display:inline-flex;margin-left:auto;font-size:10px;min-height:42px;padding:10px 12px}
+        .nav-toggle {display:none;min-height:44px;align-items:center;justify-content:center;gap:5px;font-size:12px;padding:8px;color:var(--text)}
+        .nav.menu-ready .nav-toggle {display:inline-flex}
+        .nav-links {width:100%;flex-wrap:wrap;gap:2px 18px;margin:0;padding-top:6px;border-top:1px solid var(--border)}
+        .nav-links a {display:flex;align-items:center;min-height:44px;font-size:12px}
+        .nav.menu-ready .nav-links {display:none}
+        .nav.menu-ready.menu-open .nav-links {display:flex;max-height:60vh;overflow:auto}
+      }
+      @media(max-width:900px) {
+        .sessions-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+        .hero {gap:28px;padding:36px 24px}
+        .hero-title {font-size:clamp(3rem,6.8vw,4.8rem)}
+        .hero-actions {gap:8px}
+        .hero-cta {padding:12px 16px}
+      }
+      @media(max-width:700px) {
+        .nav,.nav.scrolled {padding:8px 12px;gap:6px;min-height:68px}
+        .nav-logo {gap:6px}
+        .nav-logo img {width:38px;height:38px}
+        .nav-logo .brand-wordmark {font-size:20px}
+        .brand-wordmark small {font-size:7px;letter-spacing:.15em;margin-top:2px}
+        .nav-book {font-size:10px;padding:9px 9px;letter-spacing:.02em;min-height:40px}
+        .nav-toggle {padding:7px;font-size:11px;gap:4px}
+        .nav-toggle span:first-child {font-size:17px}
+        .nav.menu-ready.menu-open .nav-links {display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+        .hero {grid-template-columns:1fr;grid-template-areas:"copy" "photo";gap:24px;padding:26px 20px 34px}
+        .hero-inner {padding:0}
+        .hero-eyebrow {font-size:10px;margin-bottom:14px}
+        .hero-title {font-size:clamp(3.15rem,11vw,5rem);margin-bottom:18px}
+        .hero-sub {font-size:11px;margin-bottom:14px}
+        .mobile-promise {margin-bottom:20px}
+        .hero-bg {aspect-ratio:5/4;max-height:450px}
+        .hero-bg img {object-position:center 34%}
+        .hero-actions .hero-cta {flex:1 1 140px;font-size:11px;padding:12px 10px}
+        .section-head {margin-bottom:27px}
+        .section[id] {scroll-margin-top:85px}
+        .sessions-grid,.contact-grid {grid-template-columns:1fr}
+        .session-card {padding:25px 22px}
+        .portfolio-grid {gap:8px}
+        .about-image {box-shadow:7px 7px 0 #E5DCCD}
+        .fab {bottom:max(12px,env(safe-area-inset-bottom));right:12px}
+        .fab {display:none}
+        .fab-book {font-size:11px;padding:11px 16px;min-height:44px}
+        .footer-social {flex-wrap:wrap;gap:16px}
+      }
+      @media(max-width:360px) {
+        .nav-logo .brand-wordmark {font-size:18px}
+        .nav-logo img {width:32px;height:32px}
+        .nav-book {font-size:9px;padding:8px 6px}
+        .nav-toggle {padding:6px}
+        .nav-toggle span:last-child {display:none}
+      }
+      @media(prefers-reduced-motion:reduce) {*,*::before,*::after {scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
     </style>
   </head>
   <body>
     <a href="#main" class="skip-link">Skip to main content</a>
 
-    <nav class="nav" id="nav">
-      <a href="#top" class="nav-logo">Reymars<span>.</span></a>
-      <ul class="nav-links">
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#top" class="nav-logo" aria-label="Reymar’s Photography — home"><img src="images/icons/reymars-logo.png" alt="" width="512" height="512"><span class="brand-wordmark">Reymar’s<small>PHOTOGRAPHY</small></span></a>
+      <a href="#contact" class="nav-book">Book a session</a>
+      <button type="button" class="nav-toggle" aria-label="Menu / Menú" aria-expanded="false" aria-controls="main-nav-links"><span aria-hidden="true">☰</span><span>Menu</span></button>
+      <ul class="nav-links" id="main-nav-links">
         <li><a href="#portfolio">Work</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#sessions">Sessions &amp; Prices</a></li>
@@ -573,7 +715,7 @@
     <main id="main">
       <!-- HERO -->
       <section id="top" class="hero">
-        <div class="hero-bg" role="img" aria-label="Portrait session in Miami"></div>
+        <div class="hero-bg"><img src="images/Mari.webp" alt="Portrait by Reymar’s Photography in Miami" fetchpriority="high" decoding="async"></div>
         <div class="hero-inner">
           <p class="hero-eyebrow">Miami · Mobile Photography · Est. 2018</p>
           <h1 class="hero-title">
@@ -582,9 +724,9 @@
           </h1>
           <p class="hero-sub">Families <span>·</span> Portraits <span>·</span> Couples <span>·</span> Maternity</p>
           <p class="mobile-promise">Professional photography at your home or a beautiful outdoor location. We come to you.</p>
-          <div class="hero-actions"><a href="#sessions" class="hero-cta hero-cta-primary">Explore sessions &amp; prices</a><a href="#portfolio" class="hero-cta">View portfolio</a></div>
+          <div class="hero-actions"><a href="#contact" class="hero-cta hero-cta-primary">Request your date</a><a href="#portfolio" class="hero-cta">View portfolio</a><a href="#sessions" class="hero-prices">Explore sessions &amp; prices</a></div>
         </div>
-        <div class="hero-scroll">Scroll ↓</div>
+        
       </section>
 
       <!-- FILM STRIP -->
@@ -686,11 +828,11 @@
               <a href="#contact" class="btn">Request availability</a>
             </article>
           </div>
-          <p class="session-note">No studio visit needed. Travel beyond the agreed service area and any location fees will be discussed before you book. Request a quote at no cost. Once we agree on the details, a $25 booking deposit reserves your date and is applied toward your total.</p>
+          <p class="session-note">No studio visit needed. Travel beyond the agreed service area and any location fees will be discussed before you book. Request a quote at no cost. We will confirm availability and send your photography agreement. No booking deposit is required.</p>
           <div class="booking-steps" aria-label="How to book">
             <div><strong>01 · Request</strong><p>Tell us your session type, date and preferred area.</p></div>
             <div><strong>02 · Confirm</strong><p>Receive a quote, availability and session details.</p></div>
-            <div><strong>03 · Reserve</strong><p>Reserve your date with just $25, credited toward your total.</p></div>
+            <div><strong>03 · Reserve</strong><p>Sign your photography agreement. Your date is reserved once availability and the session are confirmed.</p></div>
           </div>
         </div>
       </section>
@@ -836,7 +978,7 @@
             <div class="faq-item">
               <details>
                 <summary>How do I book a session?</summary>
-                <p>Text message (SMS) is the best way to reach me. Please include your name, session type, preferred date and general location. You can also use the inquiry form, email or WhatsApp. There is no charge to request a quote. Once we agree on the details, a $25 booking deposit reserves your date. It is part of your total, not an extra fee. The remaining balance is due on the day of the session.</p>
+                <p>Start with the inquiry form below and include your name, session type, preferred date, time and general location. You can also reach us by SMS, email or WhatsApp. Requesting a quote is free. We will confirm availability and send your photography agreement. No booking deposit is required.</p>
               </details>
             </div>
             <div class="faq-item">
@@ -862,7 +1004,7 @@
             <li>Celebraciones pequeñas desde $350.</li>
             <li>Familias, graduaciones y Navidad a domicilio: solicita una cotización.</li>
           </ul>
-          <p>La mejor manera de contactarme es por mensaje de texto (SMS). Cuéntanos qué celebración tienes en mente, la fecha y la zona de Miami. Te confirmaremos disponibilidad, precio y condiciones. Solicitar una cotización no tiene costo. Una vez acordados los detalles, solo necesitas un depósito de $25 para reservar tu fecha. Este importe se descuenta del precio total; el saldo se paga el día de la sesión.</p>
+          <p>Completa el formulario para contarnos qué sesión tienes en mente, la fecha, la hora y la zona de Miami. También puedes contactarnos por SMS, correo o WhatsApp. Solicitar una cotización no tiene costo. Te confirmaremos disponibilidad y recibirás tu documento de fotografía. No se exige depósito para reservar.</p>
           <a href="#contact" class="hero-cta hero-cta-primary">Solicitar disponibilidad</a>
         </div>
       </section>
@@ -874,11 +1016,11 @@
             <div class="contact-info reveal">
               <p class="section-eyebrow">Contact</p>
               <h3>Let's create something <em style="font-family:var(--serif);color:var(--accent)">together</em>.</h3>
-              <p>Text messages (SMS) are the preferred way to reach me. Please include your name, session type, preferred date, general location and number of people. I may be unavailable to answer calls and will reply as soon as I can. English and Spanish inquiries are welcome.</p>
-              <p lang="es">Los mensajes de texto (SMS) son la mejor manera de contactarme. Incluye tu nombre, tipo de sesión, fecha preferida, zona y número de participantes. Es posible que no pueda atender llamadas; te responderé tan pronto como pueda.</p>
+              <p>Use the form to request a session and share your preferred date, time, location and number of people. You can also reach us by text, email or WhatsApp. English and Spanish inquiries are welcome.</p>
+              <p lang="es">Completa el formulario con tu tipo de sesión, fecha, hora, zona y número de participantes. También puedes escribirnos por SMS, correo electrónico o WhatsApp.</p>
               <dl>
                 <div>
-                  <dt>Text message (preferred) / SMS (preferido)</dt>
+                  <dt>Text message / SMS</dt>
                   <dd><a href="sms:+17865648544">786-564-8544</a></dd>
                   <dd><a href="sms:+17865648544" class="hero-cta hero-cta-primary" style="margin-top:12px">Send a text / Enviar SMS</a></dd>
                 </div>
@@ -944,7 +1086,7 @@
                 <label for="message">Tell us about your session / Cuéntanos sobre tu sesión</label>
                 <textarea id="message" name="message" required minlength="10" placeholder="Number of people, location preference and special requests / Participantes, locación preferida y detalles"></textarea>
               </div>
-              <p class="inquiry-note">Free inquiry, not a confirmed booking. No payment is collected here. We will confirm availability and the total before requesting a deposit. / Consulta gratuita, no confirma una reserva. No se cobra aquí. Confirmaremos disponibilidad y precio total antes de solicitar un depósito.</p>
+              <p class="inquiry-note">Free inquiry, not a confirmed booking. No payment is collected here. We will verify availability and send your agreement. / Consulta gratuita, no confirma una reserva. No se cobra aquí. Verificaremos disponibilidad y enviaremos tu documento.</p>
               <button type="submit">Request availability / Consultar</button>
             </form>
           </div>
@@ -953,7 +1095,7 @@
     </main>
 
     <footer class="footer">
-      <span>© Reymars Photography · Miami</span>
+      <a class="footer-brand" href="#top"><img src="images/icons/reymars-logo.png" alt="" width="512" height="512" loading="lazy"><span>© Reymar’s Photography · Miami</span></a>
       <div class="footer-social">
         <a href="https://www.instagram.com/reymar_s_photography/" rel="noopener" target="_blank">Instagram</a>
         <a href="https://www.facebook.com/reymarsphotography/" rel="noopener" target="_blank">Facebook</a>
@@ -1014,6 +1156,24 @@
       } else {
         document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
       }
+    </script>
+    <script>
+      (function(){
+        const nav = document.getElementById('nav');
+        const toggle = nav.querySelector('.nav-toggle');
+        const links = nav.querySelector('.nav-links');
+        if (!toggle || !links) return;
+        nav.classList.add('menu-ready');
+        function setOpen(open) {
+          nav.classList.toggle('menu-open',open);
+          toggle.setAttribute('aria-expanded',String(open));
+        }
+        toggle.addEventListener('click',()=>setOpen(toggle.getAttribute('aria-expanded')!=='true'));
+        links.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});
+        document.addEventListener('keydown',e=>{if(e.key==='Escape' && toggle.getAttribute('aria-expanded')==='true'){setOpen(false);toggle.focus()}});
+        document.addEventListener('click',e=>{if(!nav.contains(e.target))setOpen(false)});
+        window.matchMedia('(min-width:1161px)').addEventListener('change',e=>{if(e.matches)setOpen(false)});
+      })();
     </script>
   </body>
 </html>
