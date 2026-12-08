@@ -970,7 +970,6 @@
 
             <form class="contact-form reveal" method="post" action="https://formspree.io/f/xyzjedrz" autocomplete="on">
               <input type="hidden" name="_subject" value="New message from reymarsphotography.art" />
-              <input type="hidden" name="booking_policy" value="flexible-payment-v1" />
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
               <div>
                 <label for="name">Your name / Nombre</label>
@@ -1036,6 +1035,7 @@
                 </select>
               </div>
               <p class="inquiry-note">Our standard $50 deposit is credited toward your total and is normally due seven days before your session. For short-notice bookings, we will agree on a suitable deadline. We confirm availability, price and payment terms before holding a date. A submitted request is not a confirmed reservation. / El depósito habitual de $50 se descuenta del total y normalmente vence siete días antes de la sesión. Para citas de última hora, acordaremos un plazo adecuado. Confirmaremos disponibilidad, precio y condiciones antes de apartar la fecha. Enviar esta solicitud no confirma una reserva.</p>
+              <input type="hidden" name="booking_policy" value="flexible-payment-v1" />
               <button type="submit">Request my booking / Solicitar mi reserva</button>
             </form>
           </div>
@@ -1064,6 +1064,25 @@
       <img src="" alt="" />
       <p class="lightbox-caption"></p>
     </dialog>
+
+    <script>
+      // Preserve the original Formspree field sequence expected by Reymars Sign.
+      // The visible payment controls remain required. No payment is collected here.
+      function rpCompatibleFormData(data) {
+  const method=String(data.get("payment_preference")||"");
+  const timing=String(data.get("payment_timing")||"");
+  if (!["cash","card","mixed","arrange"].includes(method) || !["standard","session_day","arrange"].includes(timing)) return;
+  const message=String(data.get("message")||"");
+  // Preserve the legacy wire format; append metadata to the existing last field.
+  data.set("message",message+" | RP_PAYMENT_V1: "+method+" / "+timing);
+  data.delete("payment_preference");
+  data.delete("payment_timing");
+  data.delete("booking_policy");
+}
+      document.querySelector('form.contact-form').addEventListener('formdata', function(event) {
+        rpCompatibleFormData(event.formData);
+      });
+    </script>
 
     <script>
       // Nav scroll effect
